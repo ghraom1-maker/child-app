@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Child Application — Snap Style</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">😊 <span>Child</span><strong>App</strong></div>
+    <div class="top-actions">
+      <button id="openStories" class="icon-btn">💫</button>
+      <button id="openProfile" class="icon-btn">👤</button>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="stories-row" id="storiesRow"></section>
+
+    <section class="feed" id="feed">
+      <!-- feed items injected here -->
+    </section>
+
+    <nav class="bottom-nav">
+      <button id="btnCamera" class="nav-btn">📸</button>
+      <button id="btnHome" class="nav-btn active">🏠</button>
+      <button id="btnChat" class="nav-btn">💬</button>
+      <button id="btnProfile" class="nav-btn">👤</button>
+    </nav>
+  </main>
+
+  <!-- camera modal (fake) -->
+  <div id="cameraModal" class="modal hidden">
+    <div class="modal-inner">
+      <div class="camera-screen">📷 Prendre une photo (simulation)</div>
+      <div class="camera-actions">
+        <input id="cameraText" placeholder="Ajouter un texte..." />
+        <button id="takePhoto" class="btn">Publier Snap</button>
+        <button id="closeCamera" class="btn alt">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- chat modal -->
+  <div id="chatModal" class="modal hidden">
+    <div class="modal-inner chat-modal">
+      <div class="chat-header">Chat</div>
+      <div id="chatWindow" class="chat-window"></div>
+      <div class="chat-controls">
+        <input id="chatInput" placeholder="Tape un message..." />
+        <button id="sendMsg" class="btn">Envoyer</button>
+      </div>
+      <button id="closeChat" class="btn alt small">Fermer</button>
+    </div>
+  </div>
+
+  <!-- profile modal -->
+  <div id="profileModal" class="modal hidden">
+    <div class="modal-inner">
+      <h3>Profil</h3>
+      <label>Nom: <input id="profileName" /></label>
+      <label>Âge: <input id="profileAge" type="number" min="5" max="18" /></label>
+      <div class="profile-actions">
+        <button id="saveProfile" class="btn">Sauvegarder</button>
+        <button id="closeProfile" class="btn alt">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">Child Application — style Snap • Données locales</footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Snapchat-like bright style */
+:root{
+  --snap-yellow:#FFEB3B;
+  --bg:#FFFDE7;
+  --accent:#FFB300;
+  --card:#ffffff;
+  --dark:#1b1b1b;
+}
+
+*{box-sizing:border-box;font-family:Inter, Poppins, system-ui, -apple-system, sans-serif}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--dark);-webkit-font-smoothing:antialiased}
+
+.topbar{height:64px;background:var(--snap-yellow);display:flex;align-items:center;justify-content:space-between;padding:0 14px;border-bottom:1px solid rgba(0,0,0,0.06)}
+.logo{font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.logo span{font-weight:500}
+.top-actions{display:flex;gap:8px}
+.icon-btn{background:transparent;border:0;padding:8px;border-radius:10px;cursor:pointer;font-size:18px}
+
+.app{display:flex;flex-direction:column;height:calc(100vh - 64px);padding:12px;gap:12px}
+.stories-row{display:flex;gap:10px;overflow:auto;padding-bottom:6px}
+.story{min-width:84px;height:84px;border-radius:18px;background:linear-gradient(135deg,#ffca28,#ffd54f);display:flex;align-items:center;justify-content:center;font-weight:700;color:white;box-shadow:0 6px 18px rgba(0,0,0,0.08);flex:0 0 auto;border:4px solid rgba(255,255,255,0.6)}
+
+.feed{flex:1;overflow:auto;padding-bottom:80px}
+.feed-item{background:var(--card);border-radius:14px;padding:12px;margin-bottom:12px;box-shadow:0 6px 18px rgba(0,0,0,0.05)}
+
+/* snap header */
+.snap-meta{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.snap-thumb{width:46px;height:46px;border-radius:10px;background:var(--snap-yellow);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+/* camera modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.45)}
+.modal.hidden{display:none}
+.modal-inner{background:#fff;padding:12px;border-radius:14px;min-width:320px;max-width:520px;width:92%}
+.camera-screen{height:220px;background:linear-gradient(180deg,#fff7c2,#fff);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:36px}
+.camera-actions{display:flex;gap:8px;margin-top:10px;align-items:center}
+.camera-actions input{flex:1;padding:10px;border-radius:10px;border:1px solid #eee}
+
+/* chat modal */
+.chat-modal{display:flex;flex-direction:column;gap:8px}
+.chat-header{text-align:center;font-weight:700;padding-bottom:4px}
+.chat-window{height:260px;overflow:auto;padding:8px;border-radius:10px;background:#fff;border:1px solid #fff3b0}
+.chat-bubble{background:linear-gradient(90deg,#fff,#fff7e6);padding:8px;border-radius:10px;margin-bottom:6px;max-width:80%}
+
+/* controls */
+.btn{background:var(--dark);color:white;border:0;padding:8px 12px;border-radius:10px;cursor:pointer}
+.btn.alt{background:#fff;border:1px solid #ddd;color:var(--dark)}
+.btn.small{padding:6px 8px;font-size:13px}
+
+/* bottom nav */
+.bottom-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:rgba(255,255,255,0.9);padding:8px;border-radius:40px;display:flex;gap:14px;box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+.nav-btn{background:transparent;border:0;font-size:20px;padding:8px;border-radius:12px;cursor:pointer}
+.nav-btn.active{background:var(--snap-yellow);box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+/* footer */
+.footer{position:fixed;left:0;bottom:0;width:100%;text-align:center;padding:6px 0;font-size:12px;color:#666;background:transparent}
+@media (min-width:900px){ .app{max-width:900px;margin:0 auto} }
